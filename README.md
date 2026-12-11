@@ -34,12 +34,12 @@ Using a custom-built Sudoku solver as the canvas, this project maps internal mat
 - Feature Map Snaps: Exporting 9 x 9 grayscale visual snapshots of Layer 1 and Layer 2 to explicitly show what the model "sees" and "prioritizes" mid-decision.
 - The Metaphor Layer: Translating mathematical matrices into strategic narratives to bridge the gap between computer bytes and human understanding.
 
-#### Phase 3: Feedback & Tuning :purple_circle: *Testing*
+#### Phase 3: Feedback & Tuning :green_circle: *Complete*
 - Iterative Refinement: Using insights from the analytics phase to adjust architecture, training data, and hyperparameters in a transparent, feedback-driven loop.
 - Consider regularization techniques such as nn.Dropout2d to encourage the model to learn more robust, generalizable features rather than overfitting to specific patterns in the training data.
 - Implement model training continuation and checkpointing to allow for longer training runs and the ability to resume training from previous models.
 
-#### Phase 4: Dataset Refinement & Expansion :purple_circle: *Testing*
+#### Phase 4: Dataset Refinement & Expansion :green_circle: *Complete*
 - Generate a larger and more diverse dataset of Sudoku puzzles, so that the model is exposed to a wider variety of patterns and relationships, which can help it learn more generalizable features.
 - Increase the number of blanks first to reinforce spatial learning, so that the model learns to calculate more distant relationships and patterns rather than relying on local cues.
 - Introduce puzzles with multiple solutions to encourage temporal reasoning, so that the model is able to balance out overly confident weights with the understanding that there may be multiple valid paths to a solution.
